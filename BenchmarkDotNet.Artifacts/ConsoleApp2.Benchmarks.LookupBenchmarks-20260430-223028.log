@@ -1,0 +1,390 @@
+// Validating benchmarks:
+// ***** BenchmarkRunner: Start   *****
+// ***** Found 5 benchmark(s) in total *****
+// ***** Building 1 exe(s) in Parallel: Start   *****
+// start dotnet  restore /p:UseSharedCompilation=false /p:BuildInParallel=false /m:1 /p:Deterministic=true /p:Optimize=true in C:\Users\david\RiderProjects\ConsoleApp2\ConsoleApp2\bin\Release\net8.0\98af4b10-94c7-489d-bdc2-3ffbcfab59ab
+// command took 1.53 sec and exited with 0
+// start dotnet  build -c Release --no-restore /p:UseSharedCompilation=false /p:BuildInParallel=false /m:1 /p:Deterministic=true /p:Optimize=true in C:\Users\david\RiderProjects\ConsoleApp2\ConsoleApp2\bin\Release\net8.0\98af4b10-94c7-489d-bdc2-3ffbcfab59ab
+// command took 3.24 sec and exited with 0
+// ***** Done, took 00:00:04 (4.85 sec)   *****
+// Found 5 benchmarks:
+//   LookupBenchmarks.MemBloomOnly: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3)
+//   LookupBenchmarks.RedisBloomOnly: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3)
+//   LookupBenchmarks.SqlOnly: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3)
+//   LookupBenchmarks.MemBloomPlusSql: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3)
+//   LookupBenchmarks.RedisBloomPlusSql: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3)
+
+Setup power plan (GUID: 8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c FriendlyName: High performance)
+// **************************
+// Benchmark: LookupBenchmarks.MemBloomOnly: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3)
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet 98af4b10-94c7-489d-bdc2-3ffbcfab59ab.dll --anonymousPipes 2480 2348 --benchmarkName ConsoleApp2.Benchmarks.LookupBenchmarks.MemBloomOnly --job ShortRun --benchmarkId 0 in C:\Users\david\RiderProjects\ConsoleApp2\ConsoleApp2\bin\Release\net8.0\98af4b10-94c7-489d-bdc2-3ffbcfab59ab\bin\Release\net8.0
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.13.12
+// Runtime=.NET 8.0.23 (8.0.2325.60607), X64 RyuJIT AVX2
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX2,AES,BMI1,BMI2,FMA,LZCNT,PCLMUL,POPCNT VectorSize=256
+// Job: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3)
+
+OverheadJitting  1: 1000 op, 198400.00 ns, 198.4000 ns/op
+WorkloadJitting  1: 1000 op, 645800.00 ns, 645.8000 ns/op
+
+OverheadJitting  2: 16000 op, 274600.00 ns, 17.1625 ns/op
+WorkloadJitting  2: 16000 op, 3439800.00 ns, 214.9875 ns/op
+
+WorkloadPilot    1: 16000 op, 2796800.00 ns, 174.8000 ns/op
+WorkloadPilot    2: 32000 op, 5567400.00 ns, 173.9812 ns/op
+WorkloadPilot    3: 64000 op, 11816800.00 ns, 184.6375 ns/op
+WorkloadPilot    4: 128000 op, 21676500.00 ns, 169.3477 ns/op
+WorkloadPilot    5: 256000 op, 42407500.00 ns, 165.6543 ns/op
+WorkloadPilot    6: 512000 op, 85568600.00 ns, 167.1262 ns/op
+WorkloadPilot    7: 1024000 op, 161794900.00 ns, 158.0028 ns/op
+WorkloadPilot    8: 2048000 op, 319175600.00 ns, 155.8475 ns/op
+WorkloadPilot    9: 4096000 op, 668676000.00 ns, 163.2510 ns/op
+
+OverheadWarmup   1: 4096000 op, 9500.00 ns, 0.0023 ns/op
+OverheadWarmup   2: 4096000 op, 7600.00 ns, 0.0019 ns/op
+OverheadWarmup   3: 4096000 op, 7500.00 ns, 0.0018 ns/op
+OverheadWarmup   4: 4096000 op, 7600.00 ns, 0.0019 ns/op
+OverheadWarmup   5: 4096000 op, 7600.00 ns, 0.0019 ns/op
+OverheadWarmup   6: 4096000 op, 7500.00 ns, 0.0018 ns/op
+OverheadWarmup   7: 4096000 op, 7600.00 ns, 0.0019 ns/op
+
+OverheadActual   1: 4096000 op, 7600.00 ns, 0.0019 ns/op
+OverheadActual   2: 4096000 op, 7600.00 ns, 0.0019 ns/op
+OverheadActual   3: 4096000 op, 7600.00 ns, 0.0019 ns/op
+OverheadActual   4: 4096000 op, 7600.00 ns, 0.0019 ns/op
+OverheadActual   5: 4096000 op, 7600.00 ns, 0.0019 ns/op
+OverheadActual   6: 4096000 op, 7600.00 ns, 0.0019 ns/op
+OverheadActual   7: 4096000 op, 7600.00 ns, 0.0019 ns/op
+OverheadActual   8: 4096000 op, 7600.00 ns, 0.0019 ns/op
+OverheadActual   9: 4096000 op, 7600.00 ns, 0.0019 ns/op
+OverheadActual  10: 4096000 op, 9300.00 ns, 0.0023 ns/op
+OverheadActual  11: 4096000 op, 7600.00 ns, 0.0019 ns/op
+OverheadActual  12: 4096000 op, 7700.00 ns, 0.0019 ns/op
+OverheadActual  13: 4096000 op, 7600.00 ns, 0.0019 ns/op
+OverheadActual  14: 4096000 op, 7600.00 ns, 0.0019 ns/op
+OverheadActual  15: 4096000 op, 13400.00 ns, 0.0033 ns/op
+
+WorkloadWarmup   1: 4096000 op, 631019600.00 ns, 154.0575 ns/op
+WorkloadWarmup   2: 4096000 op, 618753900.00 ns, 151.0630 ns/op
+WorkloadWarmup   3: 4096000 op, 618149100.00 ns, 150.9153 ns/op
+
+// BeforeActualRun
+WorkloadActual   1: 4096000 op, 680923300.00 ns, 166.2410 ns/op
+WorkloadActual   2: 4096000 op, 668779400.00 ns, 163.2762 ns/op
+WorkloadActual   3: 4096000 op, 681325600.00 ns, 166.3393 ns/op
+
+// AfterActualRun
+WorkloadResult   1: 4096000 op, 680915700.00 ns, 166.2392 ns/op
+WorkloadResult   2: 4096000 op, 668771800.00 ns, 163.2744 ns/op
+WorkloadResult   3: 4096000 op, 681318000.00 ns, 166.3374 ns/op
+// GC:  36 0 0 616334672 4096000
+// Threading:  1 0 4096000
+
+// AfterAll
+// Benchmark Process 31880 has exited with code 0.
+
+Mean = 165.284 ns, StdErr = 1.005 ns (0.61%), N = 3, StdDev = 1.741 ns
+Min = 163.274 ns, Q1 = 164.757 ns, Median = 166.239 ns, Q3 = 166.288 ns, Max = 166.337 ns
+IQR = 1.532 ns, LowerFence = 162.459 ns, UpperFence = 168.586 ns
+ConfidenceInterval = [133.525 ns; 197.042 ns] (CI 99.9%), Margin = 31.758 ns (19.21% of Mean)
+Skewness = -0.38, Kurtosis = 0.67, MValue = 2
+
+// ** Remained 4 (80.0%) benchmark(s) to run. Estimated finish 2026-04-30 22:31 (0h 0m from now) **
+Setup power plan (GUID: 8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c FriendlyName: High performance)
+// **************************
+// Benchmark: LookupBenchmarks.RedisBloomOnly: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3)
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet 98af4b10-94c7-489d-bdc2-3ffbcfab59ab.dll --anonymousPipes 2480 2348 --benchmarkName ConsoleApp2.Benchmarks.LookupBenchmarks.RedisBloomOnly --job ShortRun --benchmarkId 1 in C:\Users\david\RiderProjects\ConsoleApp2\ConsoleApp2\bin\Release\net8.0\98af4b10-94c7-489d-bdc2-3ffbcfab59ab\bin\Release\net8.0
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.13.12
+// Runtime=.NET 8.0.23 (8.0.2325.60607), X64 RyuJIT AVX2
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX2,AES,BMI1,BMI2,FMA,LZCNT,PCLMUL,POPCNT VectorSize=256
+// Job: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3)
+
+OverheadJitting  1: 1000 op, 242900.00 ns, 242.9000 ns/op
+WorkloadJitting  1: 1000 op, 486455900.00 ns, 486.4559 us/op
+
+OverheadJitting  2: 1000 op, 500.00 ns, 0.5000 ns/op
+WorkloadJitting  2: 1000 op, 465391400.00 ns, 465.3914 us/op
+
+WorkloadWarmup   1: 1000 op, 434313500.00 ns, 434.3135 us/op
+WorkloadWarmup   2: 1000 op, 441939800.00 ns, 441.9398 us/op
+WorkloadWarmup   3: 1000 op, 406723300.00 ns, 406.7233 us/op
+
+// BeforeActualRun
+WorkloadActual   1: 1000 op, 386506200.00 ns, 386.5062 us/op
+WorkloadActual   2: 1000 op, 387905800.00 ns, 387.9058 us/op
+WorkloadActual   3: 1000 op, 400416100.00 ns, 400.4161 us/op
+
+// AfterActualRun
+WorkloadResult   1: 1000 op, 386506200.00 ns, 386.5062 us/op
+WorkloadResult   2: 1000 op, 387905800.00 ns, 387.9058 us/op
+WorkloadResult   3: 1000 op, 400416100.00 ns, 400.4161 us/op
+// GC:  0 0 0 284464 1000
+// Threading:  1000 33 1000
+
+// AfterAll
+// Benchmark Process 29644 has exited with code 0.
+
+Mean = 391.609 μs, StdErr = 4.422 μs (1.13%), N = 3, StdDev = 7.659 μs
+Min = 386.506 μs, Q1 = 387.206 μs, Median = 387.906 μs, Q3 = 394.161 μs, Max = 400.416 μs
+IQR = 6.955 μs, LowerFence = 376.774 μs, UpperFence = 404.593 μs
+ConfidenceInterval = [251.883 μs; 531.336 μs] (CI 99.9%), Margin = 139.727 μs (35.68% of Mean)
+Skewness = 0.37, Kurtosis = 0.67, MValue = 2
+
+// ** Remained 3 (60.0%) benchmark(s) to run. Estimated finish 2026-04-30 22:31 (0h 0m from now) **
+Setup power plan (GUID: 8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c FriendlyName: High performance)
+// **************************
+// Benchmark: LookupBenchmarks.SqlOnly: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3)
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet 98af4b10-94c7-489d-bdc2-3ffbcfab59ab.dll --anonymousPipes 2508 2336 --benchmarkName ConsoleApp2.Benchmarks.LookupBenchmarks.SqlOnly --job ShortRun --benchmarkId 2 in C:\Users\david\RiderProjects\ConsoleApp2\ConsoleApp2\bin\Release\net8.0\98af4b10-94c7-489d-bdc2-3ffbcfab59ab\bin\Release\net8.0
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.13.12
+// Runtime=.NET 8.0.23 (8.0.2325.60607), X64 RyuJIT AVX2
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX2,AES,BMI1,BMI2,FMA,LZCNT,PCLMUL,POPCNT VectorSize=256
+// Job: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3)
+
+OverheadJitting  1: 1000 op, 177100.00 ns, 177.1000 ns/op
+WorkloadJitting  1: 1000 op, 609645700.00 ns, 609.6457 us/op
+
+OverheadJitting  2: 1000 op, 400.00 ns, 0.4000 ns/op
+WorkloadJitting  2: 1000 op, 517724200.00 ns, 517.7242 us/op
+
+WorkloadWarmup   1: 1000 op, 485814400.00 ns, 485.8144 us/op
+WorkloadWarmup   2: 1000 op, 503106900.00 ns, 503.1069 us/op
+WorkloadWarmup   3: 1000 op, 487222100.00 ns, 487.2221 us/op
+
+// BeforeActualRun
+WorkloadActual   1: 1000 op, 479621900.00 ns, 479.6219 us/op
+WorkloadActual   2: 1000 op, 486042900.00 ns, 486.0429 us/op
+WorkloadActual   3: 1000 op, 499524500.00 ns, 499.5245 us/op
+
+// AfterActualRun
+WorkloadResult   1: 1000 op, 479621900.00 ns, 479.6219 us/op
+WorkloadResult   2: 1000 op, 486042900.00 ns, 486.0429 us/op
+WorkloadResult   3: 1000 op, 499524500.00 ns, 499.5245 us/op
+// GC:  0 0 0 4729536 1000
+// Threading:  5000 0 1000
+
+// AfterAll
+// Benchmark Process 31924 has exited with code 0.
+
+Mean = 488.396 μs, StdErr = 5.865 μs (1.20%), N = 3, StdDev = 10.158 μs
+Min = 479.622 μs, Q1 = 482.832 μs, Median = 486.043 μs, Q3 = 492.784 μs, Max = 499.524 μs
+IQR = 9.951 μs, LowerFence = 467.905 μs, UpperFence = 507.711 μs
+ConfidenceInterval = [303.079 μs; 673.714 μs] (CI 99.9%), Margin = 185.318 μs (37.94% of Mean)
+Skewness = 0.22, Kurtosis = 0.67, MValue = 2
+
+// ** Remained 2 (40.0%) benchmark(s) to run. Estimated finish 2026-04-30 22:31 (0h 0m from now) **
+Setup power plan (GUID: 8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c FriendlyName: High performance)
+// **************************
+// Benchmark: LookupBenchmarks.MemBloomPlusSql: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3)
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet 98af4b10-94c7-489d-bdc2-3ffbcfab59ab.dll --anonymousPipes 2516 2600 --benchmarkName ConsoleApp2.Benchmarks.LookupBenchmarks.MemBloomPlusSql --job ShortRun --benchmarkId 3 in C:\Users\david\RiderProjects\ConsoleApp2\ConsoleApp2\bin\Release\net8.0\98af4b10-94c7-489d-bdc2-3ffbcfab59ab\bin\Release\net8.0
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.13.12
+// Runtime=.NET 8.0.23 (8.0.2325.60607), X64 RyuJIT AVX2
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX2,AES,BMI1,BMI2,FMA,LZCNT,PCLMUL,POPCNT VectorSize=256
+// Job: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3)
+
+OverheadJitting  1: 1000 op, 182000.00 ns, 182.0000 ns/op
+WorkloadJitting  1: 1000 op, 334142600.00 ns, 334.1426 us/op
+
+OverheadJitting  2: 1000 op, 300.00 ns, 0.3000 ns/op
+WorkloadJitting  2: 1000 op, 267545700.00 ns, 267.5457 us/op
+
+WorkloadPilot    1: 2000 op, 507458900.00 ns, 253.7295 us/op
+
+WorkloadWarmup   1: 2000 op, 473517700.00 ns, 236.7588 us/op
+WorkloadWarmup   2: 2000 op, 469325900.00 ns, 234.6630 us/op
+WorkloadWarmup   3: 2000 op, 484497700.00 ns, 242.2489 us/op
+
+// BeforeActualRun
+WorkloadActual   1: 2000 op, 529476800.00 ns, 264.7384 us/op
+WorkloadActual   2: 2000 op, 512205700.00 ns, 256.1028 us/op
+WorkloadActual   3: 2000 op, 493107100.00 ns, 246.5536 us/op
+
+// AfterActualRun
+WorkloadResult   1: 2000 op, 529476800.00 ns, 264.7384 us/op
+WorkloadResult   2: 2000 op, 512205700.00 ns, 256.1028 us/op
+WorkloadResult   3: 2000 op, 493107100.00 ns, 246.5536 us/op
+// GC:  0 0 0 5049568 2000
+// Threading:  5020 0 2000
+
+// AfterAll
+// Benchmark Process 2344 has exited with code 0.
+
+Mean = 255.798 μs, StdErr = 5.252 μs (2.05%), N = 3, StdDev = 9.096 μs
+Min = 246.554 μs, Q1 = 251.328 μs, Median = 256.103 μs, Q3 = 260.421 μs, Max = 264.738 μs
+IQR = 9.092 μs, LowerFence = 237.690 μs, UpperFence = 274.059 μs
+ConfidenceInterval = [89.849 μs; 421.748 μs] (CI 99.9%), Margin = 165.949 μs (64.88% of Mean)
+Skewness = -0.03, Kurtosis = 0.67, MValue = 2
+
+// ** Remained 1 (20.0%) benchmark(s) to run. Estimated finish 2026-04-30 22:31 (0h 0m from now) **
+Setup power plan (GUID: 8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c FriendlyName: High performance)
+// **************************
+// Benchmark: LookupBenchmarks.RedisBloomPlusSql: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3)
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet 98af4b10-94c7-489d-bdc2-3ffbcfab59ab.dll --anonymousPipes 2372 2364 --benchmarkName ConsoleApp2.Benchmarks.LookupBenchmarks.RedisBloomPlusSql --job ShortRun --benchmarkId 4 in C:\Users\david\RiderProjects\ConsoleApp2\ConsoleApp2\bin\Release\net8.0\98af4b10-94c7-489d-bdc2-3ffbcfab59ab\bin\Release\net8.0
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.13.12
+// Runtime=.NET 8.0.23 (8.0.2325.60607), X64 RyuJIT AVX2
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX2,AES,BMI1,BMI2,FMA,LZCNT,PCLMUL,POPCNT VectorSize=256
+// Job: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3)
+
+OverheadJitting  1: 1000 op, 267200.00 ns, 267.2000 ns/op
+WorkloadJitting  1: 1000 op, 786796000.00 ns, 786.7960 us/op
+
+OverheadJitting  2: 1000 op, 600.00 ns, 0.6000 ns/op
+WorkloadJitting  2: 1000 op, 893993300.00 ns, 893.9933 us/op
+
+WorkloadWarmup   1: 1000 op, 743217900.00 ns, 743.2179 us/op
+WorkloadWarmup   2: 1000 op, 711671300.00 ns, 711.6713 us/op
+WorkloadWarmup   3: 1000 op, 751198300.00 ns, 751.1983 us/op
+
+// BeforeActualRun
+WorkloadActual   1: 1000 op, 733481900.00 ns, 733.4819 us/op
+WorkloadActual   2: 1000 op, 799152600.00 ns, 799.1526 us/op
+WorkloadActual   3: 1000 op, 711627900.00 ns, 711.6279 us/op
+
+// AfterActualRun
+WorkloadResult   1: 1000 op, 733481900.00 ns, 733.4819 us/op
+WorkloadResult   2: 1000 op, 799152600.00 ns, 799.1526 us/op
+WorkloadResult   3: 1000 op, 711627900.00 ns, 711.6279 us/op
+// GC:  0 0 0 2658096 1000
+// Threading:  3510 22 1000
+
+// AfterAll
+// Benchmark Process 5540 has exited with code 0.
+
+Mean = 748.087 μs, StdErr = 26.300 μs (3.52%), N = 3, StdDev = 45.554 μs
+Min = 711.628 μs, Q1 = 722.555 μs, Median = 733.482 μs, Q3 = 766.317 μs, Max = 799.153 μs
+IQR = 43.762 μs, LowerFence = 656.911 μs, UpperFence = 831.961 μs
+ConfidenceInterval = [-82.981 μs; 1,579.156 μs] (CI 99.9%), Margin = 831.068 μs (111.09% of Mean)
+Skewness = 0.29, Kurtosis = 0.67, MValue = 2
+
+// ** Remained 0 (0.0%) benchmark(s) to run. Estimated finish 2026-04-30 22:31 (0h 0m from now) **
+Successfully reverted power plan (GUID: 8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c FriendlyName: High performance)
+// ***** BenchmarkRunner: Finish  *****
+
+// * Export *
+  BenchmarkDotNet.Artifacts\results\ConsoleApp2.Benchmarks.LookupBenchmarks-report.csv
+  BenchmarkDotNet.Artifacts\results\ConsoleApp2.Benchmarks.LookupBenchmarks-report-github.md
+  BenchmarkDotNet.Artifacts\results\ConsoleApp2.Benchmarks.LookupBenchmarks-report.html
+
+// * Detailed results *
+LookupBenchmarks.MemBloomOnly: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3)
+Runtime = .NET 8.0.23 (8.0.2325.60607), X64 RyuJIT AVX2; GC = Concurrent Workstation
+Mean = 165.284 ns, StdErr = 1.005 ns (0.61%), N = 3, StdDev = 1.741 ns
+Min = 163.274 ns, Q1 = 164.757 ns, Median = 166.239 ns, Q3 = 166.288 ns, Max = 166.337 ns
+IQR = 1.532 ns, LowerFence = 162.459 ns, UpperFence = 168.586 ns
+ConfidenceInterval = [133.525 ns; 197.042 ns] (CI 99.9%), Margin = 31.758 ns (19.21% of Mean)
+Skewness = -0.38, Kurtosis = 0.67, MValue = 2
+-------------------- Histogram --------------------
+[163.222 ns ; 166.390 ns) | @@@
+---------------------------------------------------
+
+LookupBenchmarks.RedisBloomOnly: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3)
+Runtime = .NET 8.0.23 (8.0.2325.60607), X64 RyuJIT AVX2; GC = Concurrent Workstation
+Mean = 391.609 μs, StdErr = 4.422 μs (1.13%), N = 3, StdDev = 7.659 μs
+Min = 386.506 μs, Q1 = 387.206 μs, Median = 387.906 μs, Q3 = 394.161 μs, Max = 400.416 μs
+IQR = 6.955 μs, LowerFence = 376.774 μs, UpperFence = 404.593 μs
+ConfidenceInterval = [251.883 μs; 531.336 μs] (CI 99.9%), Margin = 139.727 μs (35.68% of Mean)
+Skewness = 0.37, Kurtosis = 0.67, MValue = 2
+-------------------- Histogram --------------------
+[386.491 μs ; 400.431 μs) | @@@
+---------------------------------------------------
+
+LookupBenchmarks.SqlOnly: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3)
+Runtime = .NET 8.0.23 (8.0.2325.60607), X64 RyuJIT AVX2; GC = Concurrent Workstation
+Mean = 488.396 μs, StdErr = 5.865 μs (1.20%), N = 3, StdDev = 10.158 μs
+Min = 479.622 μs, Q1 = 482.832 μs, Median = 486.043 μs, Q3 = 492.784 μs, Max = 499.524 μs
+IQR = 9.951 μs, LowerFence = 467.905 μs, UpperFence = 507.711 μs
+ConfidenceInterval = [303.079 μs; 673.714 μs] (CI 99.9%), Margin = 185.318 μs (37.94% of Mean)
+Skewness = 0.22, Kurtosis = 0.67, MValue = 2
+-------------------- Histogram --------------------
+[473.588 μs ; 492.076 μs) | @@
+[492.076 μs ; 508.769 μs) | @
+---------------------------------------------------
+
+LookupBenchmarks.MemBloomPlusSql: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3)
+Runtime = .NET 8.0.23 (8.0.2325.60607), X64 RyuJIT AVX2; GC = Concurrent Workstation
+Mean = 255.798 μs, StdErr = 5.252 μs (2.05%), N = 3, StdDev = 9.096 μs
+Min = 246.554 μs, Q1 = 251.328 μs, Median = 256.103 μs, Q3 = 260.421 μs, Max = 264.738 μs
+IQR = 9.092 μs, LowerFence = 237.690 μs, UpperFence = 274.059 μs
+ConfidenceInterval = [89.849 μs; 421.748 μs] (CI 99.9%), Margin = 165.949 μs (64.88% of Mean)
+Skewness = -0.03, Kurtosis = 0.67, MValue = 2
+-------------------- Histogram --------------------
+[238.276 μs ; 252.143 μs) | @
+[252.143 μs ; 268.699 μs) | @@
+---------------------------------------------------
+
+LookupBenchmarks.RedisBloomPlusSql: ShortRun(IterationCount=3, LaunchCount=1, WarmupCount=3)
+Runtime = .NET 8.0.23 (8.0.2325.60607), X64 RyuJIT AVX2; GC = Concurrent Workstation
+Mean = 748.087 μs, StdErr = 26.300 μs (3.52%), N = 3, StdDev = 45.554 μs
+Min = 711.628 μs, Q1 = 722.555 μs, Median = 733.482 μs, Q3 = 766.317 μs, Max = 799.153 μs
+IQR = 43.762 μs, LowerFence = 656.911 μs, UpperFence = 831.961 μs
+ConfidenceInterval = [-82.981 μs; 1,579.156 μs] (CI 99.9%), Margin = 831.068 μs (111.09% of Mean)
+Skewness = 0.29, Kurtosis = 0.67, MValue = 2
+-------------------- Histogram --------------------
+[681.099 μs ; 764.010 μs) | @@
+[764.010 μs ; 840.608 μs) | @
+---------------------------------------------------
+
+// * Summary *
+
+BenchmarkDotNet v0.13.12, Windows 11 (10.0.22631.6199/23H2/2023Update/SunValley3)
+AMD Ryzen 5 5600X, 1 CPU, 12 logical and 6 physical cores
+.NET SDK 8.0.417
+  [Host]   : .NET 8.0.23 (8.0.2325.60607), X64 RyuJIT AVX2
+  ShortRun : .NET 8.0.23 (8.0.2325.60607), X64 RyuJIT AVX2
+
+Job=ShortRun  IterationCount=3  LaunchCount=1  
+WarmupCount=3  
+
+| Method            | Mean         | Error         | StdDev       | Gen0   | Allocated |
+|------------------ |-------------:|--------------:|-------------:|-------:|----------:|
+| MemBloomOnly      |     165.3 ns |      31.76 ns |      1.74 ns | 0.0088 |     150 B |
+| RedisBloomOnly    | 391,609.4 ns | 139,726.71 ns |  7,658.89 ns |      - |     284 B |
+| SqlOnly           | 488,396.4 ns | 185,317.71 ns | 10,157.89 ns |      - |    4730 B |
+| MemBloomPlusSql   | 255,798.3 ns | 165,949.47 ns |  9,096.25 ns |      - |    2525 B |
+| RedisBloomPlusSql | 748,087.5 ns | 831,068.19 ns | 45,553.65 ns |      - |    2658 B |
+
+// * Legends *
+  Mean      : Arithmetic mean of all measurements
+  Error     : Half of 99.9% confidence interval
+  StdDev    : Standard deviation of all measurements
+  Gen0      : GC Generation 0 collects per 1000 operations
+  Allocated : Allocated memory per single operation (managed only, inclusive, 1KB = 1024B)
+  1 ns      : 1 Nanosecond (0.000000001 sec)
+
+// * Diagnostic Output - MemoryDiagnoser *
+
+
+// ***** BenchmarkRunner: End *****
+Run time: 00:00:33 (33.5 sec), executed benchmarks: 5
+
+Global total time: 00:00:38 (38.77 sec), executed benchmarks: 5
+// * Artifacts cleanup *
+Artifacts cleanup is finished

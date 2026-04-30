@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='utf-8' />
+<title>ConsoleApp2.Benchmarks.LookupBenchmarks-20260430-224046</title>
+
+<style type="text/css">
+	table { border-collapse: collapse; display: block; width: 100%; overflow: auto; }
+	td, th { padding: 6px 13px; border: 1px solid #ddd; text-align: right; }
+	tr { background-color: #fff; border-top: 1px solid #ccc; }
+	tr:nth-child(even) { background: #f8f8f8; }
+</style>
+</head>
+<body>
+<pre><code>
+BenchmarkDotNet v0.13.12, Windows 11 (10.0.22631.6199/23H2/2023Update/SunValley3)
+AMD Ryzen 5 5600X, 1 CPU, 12 logical and 6 physical cores
+.NET SDK 8.0.417
+  [Host]   : .NET 8.0.23 (8.0.2325.60607), X64 RyuJIT AVX2
+  ShortRun : .NET 8.0.23 (8.0.2325.60607), X64 RyuJIT AVX2
+</code></pre>
+<pre><code>Job=ShortRun  IterationCount=3  LaunchCount=1  
+WarmupCount=3  
+</code></pre>
+
+<table>
+<thead><tr><th>Method     </th><th>Mean  </th><th>Error  </th><th>StdDev</th><th>Gen0</th><th>Allocated</th>
+</tr>
+</thead><tbody><tr><td>MemBloomOnly</td><td>153.1 ns</td><td>37.72 ns</td><td>2.07 ns</td><td>0.0088</td><td>150 B</td>
+</tr><tr><td>RedisBloomOnly</td><td>361,522.3 ns</td><td>143,860.88 ns</td><td>7,885.50 ns</td><td>-</td><td>284 B</td>
+</tr><tr><td>SqlOnly</td><td>473,719.0 ns</td><td>91,422.77 ns</td><td>5,011.19 ns</td><td>-</td><td>4730 B</td>
+</tr><tr><td>MemBloomPlusSql</td><td>243,350.9 ns</td><td>93,141.92 ns</td><td>5,105.42 ns</td><td>-</td><td>2525 B</td>
+</tr><tr><td>RedisBloomPlusSql</td><td>606,900.9 ns</td><td>40,914.72 ns</td><td>2,242.67 ns</td><td>-</td><td>2653 B</td>
+</tr></tbody></table>
+</body>
+</html>

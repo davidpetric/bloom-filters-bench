@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(command -v dotnet)",
+      "Bash(dotnet --version)",
+      "Bash(command -v docker)",
+      "Bash(docker --version)",
+      "Bash(dotnet sln *)",
+      "Bash(dotnet build *)",
+      "Bash(docker version *)",
+      "Bash(docker compose *)",
+      "Bash(docker context *)",
+      "Bash(docker exec *)",
+      "Bash(MSYS_NO_PATHCONV=1 docker exec consoleapp2-mssql /opt/mssql/bin/sqlcmd -S localhost -U sa -P 'Your_password123!' -C -Q \"SELECT COUNT_BIG\\(*\\) AS rows FROM ConsoleApp2Db.dbo.Users;\")"
+    ]
+  }
+}
